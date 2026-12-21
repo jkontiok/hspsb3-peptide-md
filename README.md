@@ -2,7 +2,7 @@
 
 Computational input files, force-field topologies, ROSIE FlexPepDock scouting tables, UniProt motif-screening code, and Python/R analysis scripts supporting the human collagen prolyl 4-hydroxylase alpha(III) peptide-substrate-binding domain (**HsPSB-III**, UniProt: `Q7Z4N8`, PDB: `[XXXX]`) manuscript.
 
-> **Archival Data (Zenodo):** Heavy trajectory files (solvent-stripped `.xtc`, `.tpr`), full `gmx_MMPBSA` outputs, ROSIE PDB models, and AlphaFold 3 JSONs are archived at Zenodo: `https://doi.org/10.5281/zenodo.[XXXXXXX]`.
+> **Archival Data (Zenodo):** Heavy trajectory files (solvent-stripped `.xtc`, `.tpr`), full `gmx_MMPBSA` outputs, ROSIE PDB models, and AlphaFold 3 JSONs are archived at Zenodo: `https://doi.org/10.5281/zenodo.25472718`.
 
 ## Repository Layout
 - `01_md_inputs/` — GROMACS 2026.2 `.mdp` files, topologies (`topol.top`, `.itp`), index files, SLURM scripts, and starting coordinates for all 16 unique systems (2 apo controls, 6 ITC-panel 9-mers, 2 negative controls, 3 engineered PEG-core probes, 3 pre-order peptides).

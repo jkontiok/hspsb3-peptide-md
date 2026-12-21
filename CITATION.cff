@@ -7,7 +7,7 @@ authors:
     given-names: "Jesse"
     affiliation: "Biocenter Oulu, University of Oulu"
 repository-code: "https://github.com/jkontiok/hspsb3-peptide-md"
-doi: "10.5281/zenodo.[XXXXXXX]"
+doi: "10.5281/zenodo.25472718"
 license: MIT
 keywords:
   - GROMACS
