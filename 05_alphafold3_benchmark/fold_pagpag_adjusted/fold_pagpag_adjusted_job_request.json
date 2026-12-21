@@ -1,0 +1,25 @@
+[{
+ "name": "PAGPAG_ADJUSTED",
+ "modelSeeds": [
+  "1117624250"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "PAGPAG",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  },
+  {
+   "proteinChain": {
+    "sequence": "MSLTGDDCFQVGKVAYDMGDYYHAIPWLEEAVSLFRGSYGEWKTEDEASLEDALDHLAFAYFRAGNVSCALSLSREFLLYSPDNKRMARNVLKYERLLAESLEHHHHHH",
+    "count": 1,
+    "useStructureTemplate": false
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

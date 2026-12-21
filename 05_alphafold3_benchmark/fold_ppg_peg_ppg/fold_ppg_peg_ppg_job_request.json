@@ -1,0 +1,25 @@
+[{
+ "name": "PPG-PEG-PPG",
+ "modelSeeds": [
+  "1358238315"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "PPGPEGPPG",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  },
+  {
+   "proteinChain": {
+    "sequence": "SLTGDDCFQVGKVAYDMGDYYHAIPWLEEAVSLFRGSYGEWKTEDEASLEDALDHLAFAYFRAGNVSCALSLSREFLLYSPDNKRMARNVLKYERLLAES",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

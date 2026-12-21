@@ -1,0 +1,25 @@
+[{
+ "name": "PKG-PAG-PKG",
+ "modelSeeds": [
+  "316981629"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "PKGPAGPKG",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  },
+  {
+   "proteinChain": {
+    "sequence": "SLTGDDCFQVGKVAYDMGDYYHAIPWLEEAVSLFRGSYGEWKTEDEASLEDALDHLAFAYFRAGNVSCALSLSREFLLYSPDNKRMARNVLKYERLLAES",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

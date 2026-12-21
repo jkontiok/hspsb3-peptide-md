@@ -1,0 +1,25 @@
+[{
+ "name": "PPP-PPP-PPP",
+ "modelSeeds": [
+  "496647071"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "PPPPPPPPP",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  },
+  {
+   "proteinChain": {
+    "sequence": "SLTGDDCFQVGKVAYDMGDYYHAIPWLEEAVSLFRGSYGEWKTEDEASLEDALDHLAFAYFRAGNVSCALSLSREFLLYSPDNKRMARNVLKYERLLAES",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

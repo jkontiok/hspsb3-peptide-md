@@ -1,0 +1,25 @@
+[{
+ "name": "PAG-PAG",
+ "modelSeeds": [
+  "2104547056"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "PAGPAG",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  },
+  {
+   "proteinChain": {
+    "sequence": "SLTGDDCFQVGKVAYDMGDYYHAIPWLEEAVSLFRGSYGEWKTEDEASLEDALDHLAFAYFRAGNVSCALSLSREFLLYSPDNKRMARNVLKYERLLAES",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]
