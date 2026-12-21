@@ -1,0 +1,50 @@
+;
+;	File 'topol.top' was generated
+;	By user: unknown (46270)
+;	On host: lehmus-cn2509
+;	At date: Thu Jun 25 14:36:37 2026
+;
+;	This is a standalone topology file
+;
+;	Created by:
+;	                    :-) GROMACS - gmx pdb2gmx, 2026.2 (-:
+;	
+;	Executable:   /homedir02/jkontiok/gromacs_latest/bin/gmx
+;	Data prefix:  /homedir02/jkontiok/gromacs_latest
+;	Working dir:  /homedir02/jkontiok/ITC_PEG
+;	Command line:
+;	  gmx pdb2gmx -f peg_start.pdb -o processed.gro -ff amber19sb -water opc -ignh
+;	Force field was read from the standard GROMACS share directory.
+;
+
+; Include forcefield parameters
+#include "amber19sb.ff/forcefield.itp"
+
+; Include chain topologies
+#include "topol_Protein_chain_A.itp"
+#include "topol_Protein_chain_B.itp"
+
+; Include water topology
+#include "amber19sb.ff/opc.itp"
+
+#ifdef POSRES_WATER
+; Position restraint for each water oxygen
+[ position_restraints ]
+;  i funct       fcx        fcy        fcz
+   1    1       1000       1000       1000
+#endif
+
+; Include topology for ions
+#include "amber19sb.ff/ions_opc.itp"
+
+[ system ]
+; Name
+Protein in water
+
+[ molecules ]
+; Compound        #mols
+Protein_chain_A     1
+Protein_chain_B     1
+SOL         8374
+NA               12
+CL               3

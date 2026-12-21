@@ -1,0 +1,51 @@
+=== ROSIE INPUT & OUTPUT VERIFICATION ===
+
+--- AF3_COL15A1fragment_PSBIII ---
+  TSVs: []
+
+--- Roseet_1st_combo_ASP_VAL ---
+  TSVs: ['output\\filtered_scores.tsv', 'output\\top10_scores.tsv']
+  input\complex.pdb            -> Chain D: SER178..ALA280 (94aa) | Chain E: ALA2-GLY3-PRO4-ALA5-GLY6-PRO7-ALA8
+  input\native.pdb             -> Chain D: SER178..ALA280 (94aa) | Chain E: ALA2-GLY3-PRO4-ALA5-GLY6-PRO7-ALA8
+  output\complex.ppk.pdb       -> Chain D: SER178..ALA280 (94aa) | Chain E: ALA2-GLY3-PRO4-ALA5-GLY6-PRO7-ALA8
+  output\model_01.pdb          -> Chain D: SER178..ALA280 (94aa) | Chain E: ALA2-GLY3-PRO4-ALA5-GLY6-PRO7-ALA8
+
+--- Rosetta_2nd_combo_SandAsp ---
+  TSVs: ['output\\filtered_scores.tsv', 'output\\top10_scores.tsv']
+  input\complex.pdb            -> Chain D: SER178..ALA280 (94aa) | Chain E: ALA2-GLY3-PRO4-ASP5-GLY6-PRO7-ALA8
+  input\native.pdb             -> Chain D: SER178..ALA280 (94aa) | Chain E: ALA2-GLY3-PRO4-ASP5-GLY6-PRO7-ALA8
+  output\complex.ppk.pdb       -> Chain D: SER178..ALA280 (94aa) | Chain E: ALA2-GLY3-PRO4-ASP5-GLY6-PRO7-ALA8
+  output\model_01.pdb          -> Chain D: SER178..ALA280 (94aa) | Chain E: ALA2-GLY3-PRO4-ASP5-GLY6-PRO7-ALA8
+
+--- Rosetta_COL15A1_mutated ---
+  TSVs: ['output\\filtered_scores.tsv', 'output\\top10_scores.tsv']
+  input\complex.pdb            -> Chain D: SER178..ALA280 (94aa) | Chain E: PRO2-GLY3-SER4-PRO5-GLY6-GLU7-ASP8
+  input\native.pdb             -> Chain D: SER178..ALA280 (94aa) | Chain E: PRO2-GLY3-SER4-PRO5-GLY6-GLU7-ASP8
+  output\complex.ppk.pdb       -> Chain D: SER178..ALA280 (94aa) | Chain E: PRO2-GLY3-SER4-PRO5-GLY6-GLU7-ASP8
+  output\model_01.pdb          -> Chain D: SER178..ALA280 (94aa) | Chain E: PRO2-GLY3-SER4-PRO5-GLY6-GLU7-ASP8
+
+--- Rosetta_firstAtoD ---
+  TSVs: ['output\\filtered_scores.tsv', 'output\\top10_scores.tsv']
+  input\complex.pdb            -> Chain D: SER178..ALA280 (94aa) | Chain E: ASP2-GLY3-PRO4-ALA5-GLY6-PRO7-ALA8
+  input\native.pdb             -> Chain D: SER178..ALA280 (94aa) | Chain E: ASP2-GLY3-PRO4-ALA5-GLY6-PRO7-ALA8
+  output\complex.ppk.pdb       -> Chain D: SER178..ALA280 (94aa) | Chain E: ASP2-GLY3-PRO4-ALA5-GLY6-PRO7-ALA8
+  output\model_01.pdb          -> Chain D: SER178..ALA280 (94aa) | Chain E: ASP2-GLY3-PRO4-ALA5-GLY6-PRO7-ALA8
+
+--- Rosetta_second_AtoS ---
+  TSVs: ['filtered_scores.tsv', 'top10_scores.tsv']
+  complex.ppk.pdb              -> Chain D: SER178..ALA280 (94aa) | Chain E: ALA2-GLY3-PRO4-ALA5-GLY6-PRO7-SER8
+  model_01.pdb                 -> Chain D: SER178..ALA280 (94aa) | Chain E: ALA2-GLY3-PRO4-ALA5-GLY6-PRO7-SER8
+
+--- Rosetta_third_AtoV ---
+  TSVs: ['output\\filtered_scores.tsv', 'output\\top10_scores.tsv']
+  input\complex.pdb            -> Chain D: SER178..ALA280 (94aa) | Chain E: ALA2-GLY3-PRO4-VAL5-GLY6-PRO7-ALA8
+  input\native.pdb             -> Chain D: SER178..ALA280 (94aa) | Chain E: ALA2-GLY3-PRO4-VAL5-GLY6-PRO7-ALA8
+  output\complex.ppk.pdb       -> Chain D: SER178..ALA280 (94aa) | Chain E: ALA2-GLY3-PRO4-VAL5-GLY6-PRO7-ALA8
+  output\model_01.pdb          -> Chain D: SER178..ALA280 (94aa) | Chain E: ALA2-GLY3-PRO4-VAL5-GLY6-PRO7-ALA8
+
+--- ROSIE_I_holo ---
+  TSVs: ['output\\filtered_scores.tsv', 'output\\top10_scores.tsv']
+  input\complex.pdb            -> Chain D: SER178..ALA280 (94aa) | Chain E: ALA2-GLY3-PRO4-ALA5-GLY6-PRO7-ALA8
+  input\native.pdb             -> Chain D: SER178..ALA280 (94aa) | Chain E: ALA2-GLY3-PRO4-ALA5-GLY6-PRO7-ALA8
+  output\complex.ppk.pdb       -> Chain D: SER178..ALA280 (94aa) | Chain E: ALA2-GLY3-PRO4-ALA5-GLY6-PRO7-ALA8
+  output\model_01.pdb          -> Chain D: SER178..ALA280 (94aa) | Chain E: ALA2-GLY3-PRO4-ALA5-GLY6-PRO7-ALA8

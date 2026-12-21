@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these simulation inputs, scripts, or datasets, please cite this repository and the associated HsPSB-III manuscript."
+title: "HsPSB-III Simulation-Guided Peptide Screening (Dataset 1)"
+type: software
+authors:
+  - family-names: "Kontiokari"
+    given-names: "Jesse"
+    affiliation: "Biocenter Oulu, University of Oulu"
+repository-code: "https://github.com/jkontiok/hspsb3-peptide-md"
+doi: "10.5281/zenodo.[XXXXXXX]"
+license: MIT
+keywords:
+  - GROMACS
+  - molecular dynamics
+  - collagen prolyl 4-hydroxylase
+  - HsPSB-III
+  - MM-PBSA
+  - Q7Z4N8

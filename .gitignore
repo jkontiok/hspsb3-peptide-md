@@ -1,0 +1,17 @@
+# Exclude large binaries, trajectories, and temporary backups from GitHub
+*.xtc
+*.trr
+*.tpr
+*.cpt
+*.edr
+*.mtz
+*.pse
+*.mp4
+*.fasta
+*.fasta.gz
+#*#
+*.swp
+.ipynb_checkpoints/
+__pycache__/
+.Rhistory
+.RData

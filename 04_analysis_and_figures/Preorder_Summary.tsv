@@ -1,0 +1,4 @@
+Peptide	Frames_Sampled	Pct_Bound_le0.4nm	First_Detachment_ns	Mindist_Mean_SD_nm	Pep_RMSD_Mean_SD_nm	Polar_Contacts_Mean_SD
+DPG-PEG-PRG	401	100.0	None	0.273 +/- 0.007	0.895 +/- 0.514	6.69 +/- 1.96
+DVF-MGP-GSP	401	100.0	None	0.288 +/- 0.016	0.985 +/- 0.444	2.50 +/- 1.67
+EDG-KPG-DTG-PQG	401	95.5	83.0	0.299 +/- 0.131	1.587 +/- 0.722	4.31 +/- 2.56

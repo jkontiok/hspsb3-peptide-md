@@ -1,0 +1,12 @@
+&general
+  sys_name="Enzyme-Peptide-Complex",
+  interval=10, 
+/
+&pb
+  istrng=0.15,      
+  fillratio=4.0     
+/
+&decomp
+  idecomp=1,
+  dec_verbose=0,
+/
